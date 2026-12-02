@@ -1,0 +1,23 @@
+@bits 19
+@limit 4096
+@prior 8
+@decay 1
+b1,b2,w0,c2,c3
+b1,c1,c3,mb,ml
+b1,b2,b3,w1,c2,cw
+b4,w0,wl,pd
+c1,lsb,pp,cw,wpos
+b1,b5,b6,w0,w1,c1
+b1,b2,b3,w0,pd,wpos
+b1,b2,w0,w2,pd,cw
+b1,c1,ml
+b2,w0,w1,wl,c2,pd
+b1,b5,w0
+b7,c1,c2,pp,wpos
+b8,lsb,cw
+b1,b4,b5,w0,w1,w2
+b1,w0,wl,c1,ml,cw1
+b1,b2,b3,c2,pp
+b1,b2,b5,w0,w1,wl
+b4,c1,ab,wpos
+b1,w0,w2,wl,pd

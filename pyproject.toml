@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "abacus-v2"
+version = "0.2.0"
+description = "Non-neural, zero-backprop, exact-compression language modeling research suite (Abacus v2)"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [{ name = "Alex Moyer" }]
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26",
+    "scipy>=1.11",
+    "scikit-learn>=1.4",
+    "pyarrow>=14.0",
+    "numba>=0.60",
+]
+
+[project.optional-dependencies]
+torch = ["torch>=2.2"]
+rkhs = ["faiss-cpu>=1.8"]
+epistemic = ["epistemicevolution"]
+dev = ["pytest>=8.0"]
+all = ["torch>=2.2", "faiss-cpu>=1.8", "epistemicevolution", "pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["abacus_v2*"]
+
+[tool.pytest.ini_options]
+testpaths = ["abacus_v2/tests"]
+addopts = "-p no:cacheprovider"

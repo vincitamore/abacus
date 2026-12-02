@@ -1,0 +1,7 @@
+# Hand-written baseline, no search: the previous one to six bytes, shortest context first.
+b1
+b1,b2
+b1,b2,b3
+b1,b2,b3,b4
+b1,b2,b3,b4,b5
+b1,b2,b3,b4,b5,b6

@@ -1,0 +1,33 @@
+@bits 21
+@limit 4096
+@prior 8
+@decay 1
+@sel 16
+@sprior 1024
+@classes 64 20000
+@classes 16 20000
+@states 256 256 0 0
+@statemin 3
+l1,s4,mc,xb,xc/pv
+b3,b4,w0,s2,rb/wl
+w0,cw1,s2,wr,tk/rq
+cw,rb,rq,xb,xd/cw
+b6,b7,w0,w1,s4/a6
+b1,wl,mcl,pb,xb/wpa
+w0,pp,pd,j1,xb/wl
+w0,w1,w2,cw1,s4/rq
+b5,w0,c3,xb,xq/wqa
+b3,cw1,s2,iq,xb/a6
+c1,j1,rb,rq,mc/j1
+w0,c2,wd,wra,md/cw
+cw1,wd,mcd,xs,xd/c1
+k1,s2,m6,a6,xb/k1
+w0,w2,pd,s4,xb/xc
+wl,m6,a6,xb,xc/cw
+cw,xd,wmb,wmq,alb/wmq
+b1,wmb,alb,wk1,wsd/cw
+w0,s2,num,wmb,wmq/wmc
+lsb,a3,a4,xs,num/wsd
+b1,cw,cw1,wsd,wfb/wp
+b5,w0,w1,s4,wfb/xc
+w0,cw,mc,wfb,wfq/wfq

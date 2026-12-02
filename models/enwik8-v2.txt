@@ -1,0 +1,23 @@
+@bits 21
+@limit 4096
+@prior 8
+@decay 1
+@classes 64 20000
+@classes 16 20000
+b1,b2,c1,c3,mb
+b1,b2,b3,b4,w0
+b1,b6,b7,w0,w1
+c1,ab,l1,pp,cw
+b1,w0,c2,cw1,k1
+b2,w0,w2,pd,k1
+b3,b5,w0,ab,pp
+b1,mb,ml,pp,cw1
+b2,b8,w0,w1,c1
+b3,w0,ml
+c1,sp,m4,cw
+b1,b2,b3,pp,j2
+b2,b6,w0,w1,ab
+ml,pp,cw
+b1,b2,b3,b4,w2
+b1,b2,ab,lw,pp
+b1,b2,b5,w0,pd

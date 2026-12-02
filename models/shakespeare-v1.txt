@@ -1,0 +1,15 @@
+b1,b2,c1,c3,mb
+b1,b2,b3,b4,w0
+b1,c1,c2,pp,cw,wpos
+b1,b5,w0,w1,wl,cw
+b5,w0,wl,c2,pd
+c1,lsb,ml,wpos
+b1,b2,w0,w1,c2,pd
+b1,w0,w2,pd,cw1
+b3,w0
+c1,c2,col,ml,pp
+b1,b2,b7,w0,w1,c1
+b3,c3,cw
+w0,wl,mb,pp,pd,wpos
+b3,w0,w1,mb,cw
+c2,ab,ml,pd,cw1

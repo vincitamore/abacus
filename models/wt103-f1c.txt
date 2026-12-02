@@ -1,0 +1,24 @@
+@bits 21
+@limit 4096
+@prior 8
+@decay 1
+@classes 64 20000
+@classes 16 20000
+@states 256 256 0 0
+@statemin 3
+l1,s4,mc,xb,xc
+b3,b4,w0,s2,rb
+w0,cw1,s2,wr,tk
+cw,rb,rq,xb,xd
+b6,b7,w0,w1,s4
+b1,wl,mcl,pb,xb
+w0,pp,pd,j1,xb
+w0,w1,w2,cw1,s4
+b5,w0,c3,xb,xq
+b3,cw1,s2,iq,xb
+c1,j1,rb,rq,mc
+w0,c2,wd,wra,md
+cw1,wd,mcd,xs,xd
+k1,s2,m6,a6,xb
+w0,w2,pd,s4,xb
+wl,m6,a6,xb,xc

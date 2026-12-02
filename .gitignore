@@ -1,0 +1,28 @@
+# Rust build artifacts
+/target/
+
+# Python caches & packaging
+__pycache__/
+*.py[cod]
+*$py.class
+*.nbc
+*.nbi
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+
+# Datasets, trained weights, certified archives, and run outputs
+data/
+results/
+inputs/
+work/
+.rkhs_work_*/
+*.f32
+*.npz
+*.tgz
+*.abc
